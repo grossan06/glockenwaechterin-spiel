@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797866108|3237675';
+const CACHE_VERSION = '1797867468|4117459';
 /** @type {string} */
 const CACHE_PREFIX = 'Glockenwächterin-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
